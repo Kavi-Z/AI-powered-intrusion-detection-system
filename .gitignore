@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Tool settings on this machine
+.claude/
+
+# Dataset and derived data are large (hundreds of MB): download/rebuild them, don't commit
+Dataset/
+data/raw/*
+data/processed/*
+
+# Trained models (37 MB+): rebuild with the scripts
+models/*
+
+# Captured traffic: your own Wi-Fi and lab captures (private, and large)
+data/live*/
+data/lab*/
+*.pcap
+*.pcapng
+
+# Never commit credentials
+kaggle.json
+.env
+mlruns/
+
+# Keep the empty folders (must come after the rules above)
+!**/.gitkeep

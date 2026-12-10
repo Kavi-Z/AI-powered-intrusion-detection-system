@@ -1,0 +1,152 @@
+{
+  "version": "20261210-0918-lab",
+  "lab": {
+    "train_runs": [
+      "normal1",
+      "train1",
+      "train2"
+    ],
+    "test_runs": [
+      "test1"
+    ],
+    "lab_weight": 20.0,
+    "cap": 3000,
+    "train_flows": 8293
+  },
+  "cic": [
+    {
+      "model": "current",
+      "attacks caught": "98.98%",
+      "false alarms/day": "320",
+      "family macro-F1": "0.901"
+    },
+    {
+      "model": "with lab data",
+      "attacks caught": "96.22%",
+      "false alarms/day": "329",
+      "family macro-F1": "0.695"
+    }
+  ],
+  "lab_test": [
+    {
+      "run": "test1",
+      "test": "normal_1",
+      "expected": "Benign",
+      "flows": 102,
+      "alerted (current)": "0.0%",
+      "alerted (lab model)": "0.0%",
+      "result (current)": "clean",
+      "result (lab model)": "clean",
+      "named right (current)": "-",
+      "named right (lab model)": "-"
+    },
+    {
+      "run": "test1",
+      "test": "port_scan",
+      "expected": "PortScan",
+      "flows": 1003,
+      "alerted (current)": "0.1%",
+      "alerted (lab model)": "66.0%",
+      "result (current)": "noticed",
+      "result (lab model)": "noticed",
+      "named right (current)": "100%",
+      "named right (lab model)": "100%"
+    },
+    {
+      "run": "test1",
+      "test": "service_scan",
+      "expected": "PortScan",
+      "flows": 207,
+      "alerted (current)": "1.0%",
+      "alerted (lab model)": "39.1%",
+      "result (current)": "noticed",
+      "result (lab model)": "noticed",
+      "named right (current)": "50%",
+      "named right (lab model)": "100%"
+    },
+    {
+      "run": "test1",
+      "test": "ssh_brute",
+      "expected": "BruteForce",
+      "flows": 52,
+      "alerted (current)": "0.0%",
+      "alerted (lab model)": "0.0%",
+      "result (current)": "MISSED",
+      "result (lab model)": "MISSED",
+      "named right (current)": "-",
+      "named right (lab model)": "-"
+    },
+    {
+      "run": "test1",
+      "test": "normal_2",
+      "expected": "Benign",
+      "flows": 114,
+      "alerted (current)": "0.0%",
+      "alerted (lab model)": "0.0%",
+      "result (current)": "clean",
+      "result (lab model)": "clean",
+      "named right (current)": "-",
+      "named right (lab model)": "-"
+    },
+    {
+      "run": "test1",
+      "test": "web_login",
+      "expected": "WebAttack",
+      "flows": 267,
+      "alerted (current)": "0.0%",
+      "alerted (lab model)": "0.4%",
+      "result (current)": "MISSED",
+      "result (lab model)": "noticed",
+      "named right (current)": "-",
+      "named right (lab model)": "-"
+    },
+    {
+      "run": "test1",
+      "test": "web_scan",
+      "expected": "WebAttack",
+      "flows": 84,
+      "alerted (current)": "0.0%",
+      "alerted (lab model)": "16.7%",
+      "result (current)": "MISSED",
+      "result (lab model)": "noticed",
+      "named right (current)": "-",
+      "named right (lab model)": "29%"
+    },
+    {
+      "run": "test1",
+      "test": "slow_read",
+      "expected": "DoS",
+      "flows": 758,
+      "alerted (current)": "0.3%",
+      "alerted (lab model)": "24.9%",
+      "result (current)": "noticed",
+      "result (lab model)": "noticed",
+      "named right (current)": "-",
+      "named right (lab model)": "85%"
+    },
+    {
+      "run": "test1",
+      "test": "http_flood",
+      "expected": "DoS",
+      "flows": 43648,
+      "alerted (current)": "0.1%",
+      "alerted (lab model)": "13.1%",
+      "result (current)": "noticed",
+      "result (lab model)": "noticed",
+      "named right (current)": "69%",
+      "named right (lab model)": "4%"
+    },
+    {
+      "run": "test1",
+      "test": "normal_3",
+      "expected": "Benign",
+      "flows": 116,
+      "alerted (current)": "0.0%",
+      "alerted (lab model)": "0.0%",
+      "result (current)": "clean",
+      "result (lab model)": "clean",
+      "named right (current)": "-",
+      "named right (lab model)": "-"
+    }
+  ]
+}

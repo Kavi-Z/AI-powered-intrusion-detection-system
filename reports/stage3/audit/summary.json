@@ -1,0 +1,139 @@
+{
+  "env_features": [
+    "Init Fwd Win Bytes",
+    "Init Bwd Win Bytes",
+    "Fwd Seg Size Min"
+  ],
+  "n_all": 69,
+  "n_robust": 66,
+  "shap": {
+    "env_feature_shap_share_by_family": {
+      "Benign": 0.127,
+      "DoS": 0.2071,
+      "DDoS": 0.1898,
+      "PortScan": 0.1139,
+      "BruteForce": 0.153,
+      "WebAttack": 0.2499,
+      "Bot": 0.1537,
+      "Rare": 0.0173
+    },
+    "env_feature_shap_share_binary": 0.1455
+  },
+  "ablation": {
+    "all": {
+      "bin_recall": [
+        0.9996,
+        0.0
+      ],
+      "bin_false_alarms_day": [
+        365.3333,
+        8.3267
+      ],
+      "bin_missed": [
+        21.6667,
+        2.5166
+      ],
+      "fam_macro_f1": [
+        0.9202,
+        0.0098
+      ],
+      "fam_min_recall": [
+        0.7619,
+        0.0825
+      ],
+      "fam_false_alarms_day": [
+        315.1111,
+        5.0479
+      ],
+      "recall_Bot": [
+        0.9318,
+        0.0142
+      ],
+      "precision_Bot": [
+        0.6222,
+        0.0127
+      ]
+    },
+    "robust": {
+      "bin_recall": [
+        0.9946,
+        0.0001
+      ],
+      "bin_false_alarms_day": [
+        376.8889,
+        16.7774
+      ],
+      "bin_missed": [
+        270.3333,
+        5.8595
+      ],
+      "fam_macro_f1": [
+        0.8921,
+        0.0083
+      ],
+      "fam_min_recall": [
+        0.7916,
+        0.0679
+      ],
+      "fam_false_alarms_day": [
+        614.6667,
+        24.6937
+      ],
+      "recall_Bot": [
+        0.831,
+        0.0117
+      ],
+      "precision_Bot": [
+        0.5363,
+        0.0127
+      ]
+    }
+  },
+  "learning_curve": [
+    {
+      "train_frac": 0.01,
+      "train_rows": 15398,
+      "recall": 0.9746,
+      "false_alarms_day": 376.0,
+      "pr_auc": 0.9973,
+      "worst_attack_type": "Heartbleed",
+      "worst_attack_recall": 0.0
+    },
+    {
+      "train_frac": 0.05,
+      "train_rows": 76965,
+      "recall": 0.99,
+      "false_alarms_day": 354.6667,
+      "pr_auc": 0.9991,
+      "worst_attack_type": "Infiltration",
+      "worst_attack_recall": 0.0
+    },
+    {
+      "train_frac": 0.2,
+      "train_rows": 307859,
+      "recall": 0.9932,
+      "false_alarms_day": 358.6667,
+      "pr_auc": 0.9994,
+      "worst_attack_type": "Infiltration",
+      "worst_attack_recall": 0.2
+    },
+    {
+      "train_frac": 0.5,
+      "train_rows": 769647,
+      "recall": 0.994,
+      "false_alarms_day": 372.0,
+      "pr_auc": 0.9993,
+      "worst_attack_type": "Web Attack Sql Injection",
+      "worst_attack_recall": 0.0
+    },
+    {
+      "train_frac": 1.0,
+      "train_rows": 1539299,
+      "recall": 0.9947,
+      "false_alarms_day": 394.6667,
+      "pr_auc": 0.9996,
+      "worst_attack_type": "Web Attack Sql Injection",
+      "worst_attack_recall": 0.6667
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[isoforest] fitted on 300,000 benign flows, test FPR=0.0931% (29s)
+[autoencoder] fitted on 300,000 benign flows, test FPR=0.0913% (109s)
+[reference classifier] trained (73s)
+[unseen DoS       ] n=193,730  classifier=0.046  isoforest=0.000  autoencoder=0.270  hybrid=0.276  (37s)
+[unseen DDoS      ] n=128,014  classifier=0.635  isoforest=0.000  autoencoder=0.000  hybrid=0.635  (52s)
+[unseen PortScan  ] n=  1,956  classifier=0.149  isoforest=0.001  autoencoder=0.003  hybrid=0.136  (76s)
+[unseen BruteForce] n=  9,150  classifier=0.001  isoforest=0.000  autoencoder=0.000  hybrid=0.000  (94s)
+[unseen WebAttack ] n=  2,143  classifier=0.838  isoforest=0.000  autoencoder=0.000  hybrid=0.742  (75s)
+[unseen Bot       ] n=  1,437  classifier=0.000  isoforest=0.000  autoencoder=0.000  hybrid=0.000  (70s)
+[unseen Rare      ] n=     47  classifier=0.000  isoforest=0.191  autoencoder=0.000  hybrid=0.000  (87s)
+{
+ "known (classifier trained on it)": 0.9282,
+ "classifier (unseen)": 0.2385,
+ "isoforest": 0.0274,
+ "autoencoder": 0.039,
+ "hybrid (classifier OR autoencoder)": 0.2557
+}
+{
+ "known (classifier trained on it)": 394.7,
+ "classifier (unseen)": 374.7,
+ "isoforest": 346.7,
+ "autoencoder": 340.0,
+ "hybrid (classifier OR autoencoder)": 358.1
+}
+
+Reports in C:\Users\Kza\Desktop\Projects\AI Intrusion Detection\reports\stage3\unseen\fpr_0.001

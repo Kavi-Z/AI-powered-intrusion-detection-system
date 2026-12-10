@@ -1,0 +1,28 @@
+robust: 66 features, live-safe: 54 features
+binary trained (93s)
+family trained (196s)
+autoencoder trained (36s)
+                      robust (66)  live-safe (54)
+attacks_caught             0.9947          0.9922
+missed                   266.0000        396.0000
+false_alarms_per_day     394.6667        369.3333
+pr_auc                     0.9996          0.9994
+family_macro_f1            0.9015          0.9010
+                          robust (66)  live-safe (54)
+Label                                                
+Benign                         0.0011          0.0010
+Bot                            0.7674          0.7256
+DDoS                           0.9993          0.9987
+DoS GoldenEye                  0.9994          0.9890
+DoS Hulk                       0.9948          0.9921
+DoS Slowhttptest               0.9987          0.9949
+DoS slowloris                  0.9988          0.9963
+FTP-Patator                    0.9978          0.9978
+Heartbleed                     1.0000          1.0000
+Infiltration                   0.8000          0.8000
+PortScan                       0.9626          0.9116
+SSH-Patator                    0.9317          0.9317
+Web Attack Brute Force         0.9273          0.9273
+Web Attack Sql Injection       0.6667          0.0000
+Web Attack XSS                 0.9796          0.9796
+Saved live-safe models in C:\Users\Kza\Desktop\Projects\AI Intrusion Detection\models

@@ -1,0 +1,31 @@
+Lab: training runs ['normal1', 'train1', 'train2'], test runs ['test1']
+family
+Benign        1042
+BruteForce      52
+DoS           4178
+PortScan      2181
+WebAttack      840
+CIC-IDS2017: 1,539,299 train, 329,850 validation, 329,850 test rows
+binary model: 203 trees (30 s)
+family model: 58 trees (70 s)
+autoencoder: 300,000 CIC + 1,042x10 lab normal flows (31 s)
+
+CIC-IDS2017 test set (0.1% budget):
+        model attacks caught false alarms/day family macro-F1
+      current         98.98%              320           0.901
+with lab data         96.22%              329           0.695
+
+Held-out lab runs (never used for training):
+  run         test   expected  flows alerted (current) alerted (lab model) result (current) result (lab model) named right (current) named right (lab model)
+test1     normal_1     Benign    102              0.0%                0.0%            clean              clean                     -                       -
+test1    port_scan   PortScan   1003              0.1%               66.0%          noticed            noticed                  100%                    100%
+test1 service_scan   PortScan    207              1.0%               39.1%          noticed            noticed                   50%                    100%
+test1    ssh_brute BruteForce     52              0.0%                0.0%           MISSED             MISSED                     -                       -
+test1     normal_2     Benign    114              0.0%                0.0%            clean              clean                     -                       -
+test1    web_login  WebAttack    267              0.0%                0.4%           MISSED            noticed                     -                       -
+test1     web_scan  WebAttack     84              0.0%               16.7%           MISSED            noticed                     -                     29%
+test1    slow_read        DoS    758              0.3%               24.9%          noticed            noticed                     -                     85%
+test1   http_flood        DoS  43648              0.1%               13.1%          noticed            noticed                   69%                      4%
+test1     normal_3     Benign    116              0.0%                0.0%            clean              clean                     -                       -
+
+Saved C:\Users\Kza\Desktop\Projects\AI Intrusion Detection\models\detector_lab.joblib and C:\Users\Kza\Desktop\Projects\AI Intrusion Detection\reports\lab_training\summary.md (162 s)

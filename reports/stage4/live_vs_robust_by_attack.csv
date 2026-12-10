@@ -1,0 +1,16 @@
+Label,robust (66),live-safe (54)
+Benign,0.0011,0.001
+Bot,0.7674,0.7256
+DDoS,0.9993,0.9987
+DoS GoldenEye,0.9994,0.989
+DoS Hulk,0.9948,0.9921
+DoS Slowhttptest,0.9987,0.9949
+DoS slowloris,0.9988,0.9963
+FTP-Patator,0.9978,0.9978
+Heartbleed,1.0,1.0
+Infiltration,0.8,0.8
+PortScan,0.9626,0.9116
+SSH-Patator,0.9317,0.9317
+Web Attack Brute Force,0.9273,0.9273
+Web Attack Sql Injection,0.6667,0.0
+Web Attack XSS,0.9796,0.9796

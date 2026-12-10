@@ -1,0 +1,11 @@
+{'train': '1,539,299', 'val': '329,850', 'test': '329,850'} | 69 features
+[binary] majority       recall=0.0000 precision=0.0000 false_alarms/day=0 train=0s
+[binary] logreg         recall=0.7559 precision=0.9923 false_alarms/day=396 train=9s
+[binary] random_forest  recall=0.9975 precision=0.9943 false_alarms/day=384 train=71s
+[binary] lightgbm       recall=0.9996 precision=0.9947 false_alarms/day=359 train=43s
+[family] majority       macro_f1=0.1146 min_recall=0.000 false_alarms/day=0 train=2s
+[family] logreg         macro_f1=0.7334 min_recall=0.842 false_alarms/day=4688 train=50s
+[family] random_forest  macro_f1=0.9342 min_recall=0.857 false_alarms/day=445 train=50s
+[family] lightgbm       macro_f1=0.9305 min_recall=0.714 false_alarms/day=309 train=132s
+
+Reports in C:\Users\Kza\Desktop\Projects\AI Intrusion Detection\reports\stage2

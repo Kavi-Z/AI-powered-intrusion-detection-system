@@ -1,0 +1,2 @@
+flow_id,timestamp,src_ip,src_port,dst_ip,dst_port,verdict,family,severity,attack_probability,anomaly_ratio,data_issue,explained,time,reasons,rule,test
+,1796803911.69498,192.168.56.1,,192.168.56.10,,rule,PortScan,medium,,,False,True,2026-12-09T13:43:53,"[{'feature': 'port_scan', 'text': '192.168.56.1 contacted 30 different ports on 192.168.56.10 within 60 s'}]",port_scan,port_scan

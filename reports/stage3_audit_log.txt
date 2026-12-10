@@ -1,0 +1,14 @@
+[shap] done in 216s: {'env_feature_shap_share_by_family': {'Benign': 0.127, 'DoS': 0.2071, 'DDoS': 0.1898, 'PortScan': 0.1139, 'BruteForce': 0.153, 'WebAttack': 0.2499, 'Bot': 0.1537, 'Rare': 0.0173}, 'env_feature_shap_share_binary': 0.1455}
+[ablation] all    seed=42    bin_recall=0.9996 fam_macro_f1=0.9305 (195s)
+[ablation] all    seed=7     bin_recall=0.9996 fam_macro_f1=0.9192 (208s)
+[ablation] all    seed=2026  bin_recall=0.9995 fam_macro_f1=0.9109 (205s)
+[ablation] robust seed=42    bin_recall=0.9947 fam_macro_f1=0.9015 (280s)
+[ablation] robust seed=7     bin_recall=0.9947 fam_macro_f1=0.8881 (239s)
+[ablation] robust seed=2026  bin_recall=0.9945 fam_macro_f1=0.8865 (452s)
+[curve]    1% (15,398 rows) recall=0.9746 worst=Heartbleed 0.00 (5s)
+[curve]    5% (76,965 rows) recall=0.9900 worst=Infiltration 0.00 (7s)
+[curve]   20% (307,859 rows) recall=0.9932 worst=Infiltration 0.20 (20s)
+[curve]   50% (769,647 rows) recall=0.9940 worst=Web Attack Sql Injection 0.00 (43s)
+[curve]  100% (1,539,299 rows) recall=0.9947 worst=Web Attack Sql Injection 0.67 (88s)
+
+Reports in C:\Users\Kza\Desktop\Projects\AI Intrusion Detection\reports\stage3\audit

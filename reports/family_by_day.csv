@@ -1,0 +1,9 @@
+Family,Fri,Mon,Thu,Tue,Wed
+Benign,353996,458748,321567,366366,361845
+Bot,1437,0,0,0,0
+BruteForce,0,0,0,9150,0
+DDoS,128014,0,0,0,0
+DoS,0,0,0,0,193730
+PortScan,1956,0,0,0,0
+Rare,0,0,36,0,11
+WebAttack,0,0,2143,0,0

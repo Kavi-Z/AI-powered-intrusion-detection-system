@@ -1,0 +1,30 @@
+{
+  "robust": {
+    "attacks_caught": 0.994729751149152,
+    "missed": 266,
+    "false_alarms_per_day": 394.6666666666667,
+    "pr_auc": 0.9996008536539047,
+    "family_macro_f1": 0.9015448230482527
+  },
+  "live": {
+    "attacks_caught": 0.9921540656205421,
+    "missed": 396,
+    "false_alarms_per_day": 369.3333333333333,
+    "pr_auc": 0.9993843546739083,
+    "family_macro_f1": 0.9009549811781821
+  },
+  "removed": [
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count",
+    "Fwd PSH Flags",
+    "Fwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length"
+  ]
+}

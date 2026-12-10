@@ -1,0 +1,16 @@
+Family,Label,rows,percent
+Benign,Benign,1862522,84.6986
+DoS,DoS Hulk,172846,7.8602
+DDoS,DDoS,128014,5.8215
+DoS,DoS GoldenEye,10282,0.4676
+BruteForce,FTP-Patator,5931,0.2697
+DoS,DoS slowloris,5374,0.2444
+DoS,DoS Slowhttptest,5228,0.2377
+BruteForce,SSH-Patator,3219,0.1464
+PortScan,PortScan,1956,0.0889
+WebAttack,Web Attack Brute Force,1470,0.0668
+Bot,Bot,1437,0.0653
+WebAttack,Web Attack XSS,652,0.0296
+Rare,Infiltration,36,0.0016
+WebAttack,Web Attack Sql Injection,21,0.001
+Rare,Heartbleed,11,0.0005

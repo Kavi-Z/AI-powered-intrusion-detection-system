@@ -1,0 +1,95 @@
+{
+  "false_alarms_per_day": {
+    "known (classifier trained on it)": 3737.3,
+    "classifier (unseen)": 3712.6,
+    "isoforest": 3818.7,
+    "autoencoder": 3664.0,
+    "hybrid (classifier OR autoencoder)": 3682.9
+  },
+  "mean_unseen_detection": {
+    "known (classifier trained on it)": 0.9473,
+    "classifier (unseen)": 0.2959,
+    "isoforest": 0.1135,
+    "autoencoder": 0.202,
+    "hybrid (classifier OR autoencoder)": 0.3955
+  },
+  "per_family": [
+    {
+      "family": "DoS",
+      "n_flows": 193730,
+      "known (classifier trained on it)": 0.9991,
+      "classifier (unseen)": 0.1409,
+      "isoforest": 0.0343,
+      "autoencoder": 0.487,
+      "hybrid (classifier OR autoencoder)": 0.5221,
+      "hybrid_test_fpr": 0.0101,
+      "classifier_test_fpr": 0.0101
+    },
+    {
+      "family": "DDoS",
+      "n_flows": 128014,
+      "known (classifier trained on it)": 0.9998,
+      "classifier (unseen)": 0.6357,
+      "isoforest": 0.0027,
+      "autoencoder": 0.1764,
+      "hybrid (classifier OR autoencoder)": 0.6358,
+      "hybrid_test_fpr": 0.0099,
+      "classifier_test_fpr": 0.0099
+    },
+    {
+      "family": "PortScan",
+      "n_flows": 1956,
+      "known (classifier trained on it)": 0.9966,
+      "classifier (unseen)": 0.4294,
+      "isoforest": 0.1278,
+      "autoencoder": 0.1319,
+      "hybrid (classifier OR autoencoder)": 0.3701,
+      "hybrid_test_fpr": 0.0098,
+      "classifier_test_fpr": 0.0098
+    },
+    {
+      "family": "BruteForce",
+      "n_flows": 9150,
+      "known (classifier trained on it)": 0.9774,
+      "classifier (unseen)": 0.0045,
+      "isoforest": 0.0,
+      "autoencoder": 0.0019,
+      "hybrid (classifier OR autoencoder)": 0.0026,
+      "hybrid_test_fpr": 0.0099,
+      "classifier_test_fpr": 0.01
+    },
+    {
+      "family": "WebAttack",
+      "n_flows": 2143,
+      "known (classifier trained on it)": 0.9595,
+      "classifier (unseen)": 0.8609,
+      "isoforest": 0.0,
+      "autoencoder": 0.0,
+      "hybrid (classifier OR autoencoder)": 0.8549,
+      "hybrid_test_fpr": 0.0099,
+      "classifier_test_fpr": 0.01
+    },
+    {
+      "family": "Bot",
+      "n_flows": 1437,
+      "known (classifier trained on it)": 0.8419,
+      "classifier (unseen)": 0.0,
+      "isoforest": 0.0125,
+      "autoencoder": 0.0,
+      "hybrid (classifier OR autoencoder)": 0.0,
+      "hybrid_test_fpr": 0.0099,
+      "classifier_test_fpr": 0.01
+    },
+    {
+      "family": "Rare",
+      "n_flows": 47,
+      "known (classifier trained on it)": 0.8571,
+      "classifier (unseen)": 0.0,
+      "isoforest": 0.617,
+      "autoencoder": 0.617,
+      "hybrid (classifier OR autoencoder)": 0.383,
+      "hybrid_test_fpr": 0.0099,
+      "classifier_test_fpr": 0.0099
+    }
+  ]
+}

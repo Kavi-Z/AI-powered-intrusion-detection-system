@@ -1,0 +1,1 @@
+flow_id,timestamp,src_ip,src_port,dst_ip,dst_port,verdict,family,severity,attack_probability,anomaly_ratio,data_issue,explained,time,reasons,rule,test

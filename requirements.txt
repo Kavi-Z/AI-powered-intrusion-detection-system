@@ -1,0 +1,24 @@
+# Stage 0-1: data
+numpy
+pandas
+pyarrow
+kaggle
+
+# Stage 2+: modelling (installed now so notebooks work)
+scikit-learn
+xgboost
+lightgbm
+matplotlib
+seaborn
+jupyter
+
+# Stage 4: service and dashboard
+fastapi
+uvicorn
+python-multipart
+streamlit
+httpx
+pytest
+
+# Stage 4: live capture (packet capture needs Npcap on Windows)
+scapy
